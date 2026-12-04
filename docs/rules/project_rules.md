@@ -93,6 +93,7 @@ Welcome. Please read this section before opening a PR.
 - New tests written and passing.
 - Config/data changes are in the appropriate `data/` files, not hardcoded.
 - If your change touches the manifest schema or config structure, document it.
+- After pushing, check the GitHub Actions run for failures and for warnings or notices.
 
 ### Style
 - Follow existing patterns in the codebase before reaching for something new.
