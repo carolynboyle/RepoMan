@@ -69,11 +69,14 @@ Current candidates identified in this project:
 
 ## Secrets Handling
 
-> **Coming soon:** Full section on secrets management, SSH credentials, and keychain integration. Placeholder rules until then:
-> - Secrets never in code or config files.
-> - Secrets never in the manifest — manifests hold *references*, not values.
-> - Use the system keychain (`keyring` in Python) as the default store.
-> - No hidden background processes. Everything the app does with credentials is explicit and visible.
+Full policy: [Secrets Discipline — repo_rules.md](https://github.com/carolynboyle/RepoMan/blob/main/docs/repo_rules.md#secrets-discipline)
+
+Short form:
+- Secrets never in code or config files.
+- Secrets never in the manifest — manifests hold *references*, not values.
+- Use the system keychain (`keyring` in Python) as the default store.
+- No hidden background processes. Everything the app does with credentials is explicit and visible.
+- `.claude/settings.local.json` is gitignored in every repo — see repo_rules.md for why.
 
 ---
 
