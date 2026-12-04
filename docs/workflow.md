@@ -65,7 +65,7 @@ The flow above is the target. Not every step is built.
 | Import | Linda Import bookmarklet | implemented |
 | Wrap up | by hand | manual; routes are planned |
 
-Planned work and known bugs are tracked in `docs/roadmap.md`. Until the
+Planned work and known bugs are tracked in `docs/design/roadmap.md`. Until the
 planned pieces exist, do the missing steps by hand: run `lindakit review`
 to produce `review.json`, then archive and commit the raw export alongside it
 (see below), which makes the manual path equally safe.

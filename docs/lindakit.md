@@ -148,7 +148,7 @@ entry appears.
 ## Planned changes
 
 This reference describes the commands as they behave today. These changes are
-designed but not yet built; see `docs/roadmap.md` for the full list and
+designed but not yet built; see `docs/design/roadmap.md` for the full list and
 `docs/workflow.md` for how they fit the workflow.
 
 - **`lindakit export` writes `review.json`** with a default decision for every

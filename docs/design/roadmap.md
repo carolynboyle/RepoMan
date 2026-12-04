@@ -107,3 +107,17 @@ Full integration of the RepoMan workflow as a Curator crew member role:
 
 This is the end state; the standalone bookmarklets and `lindakit` are the
 path to understanding what the Curator implementation needs to do.
+
+---
+
+## Rules and docs cleanup (noted 2026-12-03, not urgent)
+
+- [ ] Move `docs/repo_rules.md` into `docs/rules/` and update links to it,
+  including the one in the Secrets Handling section of `project_rules.md`
+- [ ] `repo_rules.md` still names `claude/project_rules.md`; point it at
+  `docs/rules/project_rules.md` (synced into Claude Projects from GitHub)
+- [ ] Add the GitHub-synced rules file to the other coding projects
+- [ ] Remove duplicate rules docs from the Curator Claude Project
+  (`github_rules.md` twice, `repo_rules.md`, `sql_conventions.md`), after
+  confirming each has a home in this repo
+- [ ] Retire the stray `~/projects/documentation/project_rules.md` copy

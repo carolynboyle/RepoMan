@@ -14,7 +14,7 @@ window.
 | `docs/workflow.md` | The Claude Project context cleanup workflow, with flowchart |
 | `docs/naming-conventions.md` | How to name context docs so they sort themselves |
 | `docs/lindakit.md` | Installing and using the `lindakit` CLI |
-| `docs/roadmap.md` | What is built and what is planned |
+| `docs/design/roadmap.md` | What is built and what is planned |
 
 ---
 
@@ -77,7 +77,7 @@ Nothing is lost: everything is archived and committed before anything is deleted
 
 Full walkthrough and a flowchart: `docs/workflow.md`
 How to name docs so they sort themselves: `docs/naming-conventions.md`
-What is built and what is planned: `docs/roadmap.md`
+What is built and what is planned: `docs/design/roadmap.md`
 
 ---
 
